@@ -5,7 +5,7 @@ Get hashtags a user has recently searched.
 use Instagram\User\RecentlySearchedHashtags;
 
 $config = array( // instantiation config params
-    'user_id' => '<USER_ID>',
+    'user_id' => '<IG_USER_ID>',
     'access_token' => '<ACCESS_TOKEN>',
 );
 
