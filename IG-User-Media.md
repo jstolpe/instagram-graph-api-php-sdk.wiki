@@ -18,7 +18,7 @@ $media = new Media( $config );
 $userMedia = $media->getSelf();
 ```
 
-## Creating an Image Container
+## Creating an Image IG Container
 Create an image IG Container for use in the post publishing process.
 ### Code
 ```php
@@ -53,7 +53,7 @@ $imageContainer = $media->create( $imageContainerParams );
 $imageContainerId = $imageContainer['id'];
 ```
 
-## Creating a Video Container
+## Creating a Video IG Container
 Create an video IG Container for use in the post publishing process.
 ### Code
 ```php
