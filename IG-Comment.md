@@ -1,7 +1,6 @@
 Represents and IG comment on a media post.
 ## Getting a Comment
 Get data for the specified comment.
-### Code
 ```php
 use Instagram\Comment\Comment;
 
@@ -19,7 +18,6 @@ $commentInfo = $comment->getSelf();
 ```
 ## Show/Hide a Comment
 Show or hide the specified comment.
-### Code
 ```php
 use Instagram\Comment\Comment;
 
@@ -37,7 +35,6 @@ $commentShowHide = $comment->setHide( '<BOOLEAN>' );
 ```
 ## Delete a Comment
 Delete the specified comment.
-### Code
 ```php
 use Instagram\Comment\Comment;
 
