@@ -17,7 +17,8 @@ $userBusinessDiscovery = $businessDiscovery->getSelf();
  * is expecting for the given key.
  * 
  * Example Instagram Graph API "https://url-to-endpoint/?param1=value1&param2=value2"
- * To override default values with the sdk, your custom params array you pass to getSelf() would look like this:
+ * To override default values with the sdk, your custom params array you pass to getSelf()
+ * would look like this:
  *     $params = array(
  *         'param1' => 'value1',
  *         'param2' => 'value2'
