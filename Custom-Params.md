@@ -4,19 +4,34 @@ By default the getSelf() will ask for and return all possible parameters and fie
 ### Code - Default
 ```php
 /**
- * sdk defaults to return all fields
- * 'business_discovery.username(<USERNAME>){username,website,name,ig_id,id,profile_picture_url,biography,follows_count,followers_count,media_count,media{id,username,caption,like_count,comments_count,timestamp,media_product_type,media_type,owner,permalink,media_url,children{id,media_type,media_url}}}'
+ * SDK defaults to returning all fields for any endpoint if you don't pass in any params.
+ * Fields returned by default 'business_discovery.username(<USERNAME>){username,website,name,ig_id,id,profile_picture_url,biography,follows_count,followers_count,media_count,media{id,username,caption,like_count,comments_count,timestamp,media_product_type,media_type,owner,permalink,media_url,children{id,media_type,media_url}}}'
  */
 $userBusinessDiscovery = $businessDiscovery->getSelf();
 ```
-### Code - Specifying Params
+### Code - Custom Params
 ```php
 /**
- * specifying our params we just want the username and profile picture
- * 'business_discovery.username(<USERNAME>){username,profile_picture_url}'
+ * Custom params array structure is very important. The key must match what Instagram Graph API 
+ * is expecting as the parameter name. The value must also match what the Instagram Graph API 
+ * is expecting for the given key.
+ * 
+ * Example Instagram Graph API "https://url-to-endpoint/?param1=value1&param2=value2"
+ * To override default values with the sdk, your custom params array you pass to getSelf() would look like this:
+ *     $params = array(
+ *         'param1' => 'value1',
+ *         'param2' => 'value2'
+ *     );
+ */
+
+/**
+ * Here is a real example call for business discovery getSelf(). Instead of defaulting to return all the fields,
+ * we are only requesting the username and profile picture url. With this custom params array, when the SDK makes
+ * the call to the endpoint, it would look like this:
+ *
+ * "https://url-to-endpoint/?fields=business_discovery.username(<USERNAME>){username,profile_picture_url}"
  */
 $params = array( // key value pairs must match what the Instagram Graph API expects for the endpoint you are hitting
-    // fields is the GET url parameter and the value is the string the Instagram Graph API requires for business discovery endpoint
     'fields' => 'business_discovery.username(<USERNAME>){username,profile_picture_url}'
 );
 $userBusinessDiscovery = $businessDiscovery->getSelf( $params );
