@@ -15,13 +15,4 @@ $insights = new Insights( $config );
 
 // initial response
 $userInsights = $insights->getSelf();
-
-if ( $insights->pagingNextLink ) { // get next page
-    $nextPage = $insights->getPage( Params::NEXT );
-}
-
-if ( $insights->pagingPreviousLink ) { // get prev page
-    $prevPage = $insights->getPage( Params::PREV );
-}
-
 ```
