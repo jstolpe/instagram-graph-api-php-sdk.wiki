@@ -1,6 +1,7 @@
-The Instagram Graph API PHP SDK allows for fully customizable request so you can create any call from scratch.
+The Instagram Graph API PHP SDK allows for fully customizable request so you can create any call from scratch. There are a few ways you can go about creating an api call from scratch.
 
-### Code - From Scratch Setup
+## Custom API Calls
+### Structure
 ```php
 // first we have to instantiate the core Instagram class with our access token
 $instagram = new Instagram\Instagram( array(
@@ -26,7 +27,7 @@ $response = $instagram->method( array(
 ) );
 ```
 
-### Code - Example Business Discovery
+### Example Business Discovery
 ```php
 // first we have to instantiate the core Instagram class
 $instagram = new Instagram\Instagram( array(
