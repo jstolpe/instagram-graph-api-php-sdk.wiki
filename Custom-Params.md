@@ -12,12 +12,12 @@ $userBusinessDiscovery = $businessDiscovery->getSelf();
 ### Code - Specifying Params
 ```php
 /**
- * specifying our params
- * 'business_discovery.username(<USERNAME>){username,profile_picture_url,follows_count,followers_count,media_count}'
+ * specifying our params we just want the username and profile picture
+ * 'business_discovery.username(<USERNAME>){username,profile_picture_url}'
  */
 $params = array( // key value pairs must match what the Instagram Graph API expects for the endpoint you are hitting
     // fields is the GET url parameter and the value is the string the Instagram Graph API requires for business discovery endpoint
-    'fields' => 'business_discovery.username(<USERNAME>){username,profile_picture_url,follows_count,followers_count,media_count}'
+    'fields' => 'business_discovery.username(<USERNAME>){username,profile_picture_url}'
 );
 $userBusinessDiscovery = $businessDiscovery->getSelf( $params );
 ```
