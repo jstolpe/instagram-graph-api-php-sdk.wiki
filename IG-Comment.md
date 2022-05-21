@@ -35,3 +35,21 @@ $comment = new Comment( $config );
 // set the hide to either true or false
 $commentShowHide = $comment->setHide( '<BOOLEAN>' );
 ```
+## Delete a Comment
+Delete the specified comment.
+### Code
+```php
+use Instagram\Comment\Comment;
+
+$config = array( // instantiation config params
+    'user_id' => '<USER_ID>',
+    'comment_id' => '<COMMENT_ID>', // id of comment to delete
+    'access_token' => '<ACCESS_TOKEN>',
+);
+
+// instantiate comment for use
+$comment = new Comment( $config );
+
+// delete the comment from IG
+$commentDeleted = $comment->remove();
+```
