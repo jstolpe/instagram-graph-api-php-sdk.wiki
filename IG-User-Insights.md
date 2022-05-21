@@ -1,6 +1,4 @@
 Get social metrics for an Instagram user.
-
-### Code
 ```php
 use Instagram\User\Insights;
 
