@@ -20,5 +20,4 @@ $params = array( // key value pairs must match what the Instagram Graph API expe
     'fields' => 'business_discovery.username(<USERNAME>){username,profile_picture_url,follows_count,followers_count,media_count}'
 );
 $userBusinessDiscovery = $businessDiscovery->getSelf( $params );
-
 ```
