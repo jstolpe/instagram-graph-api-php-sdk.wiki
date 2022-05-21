@@ -2,7 +2,6 @@ The Instagram Graph API PHP SDK allows for you to specify custom params. By defa
 
 The getSelf() will return all possible parameters and fields for an endpoint. However, you can pass an array into any getSelf() function call to specify certain parameters. The key value pair in the custom params passed in must match the required key values expected by the Instagram Graph API. 
 
-Let's look at business discovery as an example.
 ### Structure
 ```php
 /**
