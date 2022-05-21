@@ -9,6 +9,9 @@ $config = array( // instantiation config params
     'access_token' => '<ACCESS_TOKEN>',
 );
 
-// get page info            
-$page = ( new Page( $config ) )->getSelf();
+// instantiate page        
+$page = new Page( $config );
+
+// get info
+$pageInfo = $page->getSelf();
 ```
