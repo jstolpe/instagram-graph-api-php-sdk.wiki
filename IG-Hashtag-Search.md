@@ -1,6 +1,4 @@
 Get the ID for a hashtag.
-
-### Code
 ```php
 use Instagram\HashtagSearch\HashtagSearch;
 
