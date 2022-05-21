@@ -1,6 +1,4 @@
 Get stories for an Instagram user.
-
-### Code
 ```php
 use Instagram\User\Stories;
 
