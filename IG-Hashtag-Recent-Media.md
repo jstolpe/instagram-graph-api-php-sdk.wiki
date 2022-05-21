@@ -1,6 +1,4 @@
 Get the most recent media published for a given hashtag.
-
-### Code
 ```php
 use Instagram\Hashtag\RecentMedia;
 
