@@ -1,6 +1,4 @@
 Live media for an Instagram user.
-
-### Code
 ```php
 use Instagram\User\LiveMedia;
 
