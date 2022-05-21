@@ -1,6 +1,4 @@
 Get a Instagram users content publishing usage.
-
-### Code
 ```php
 use Instagram\User\ContentPublishingLimit;
 
