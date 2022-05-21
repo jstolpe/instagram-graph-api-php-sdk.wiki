@@ -17,7 +17,7 @@ $instagram = new Instagram\Instagram( array(
  */
 $response = $instagram->method( array(
     'endpoint' => '/<ENDPOINT>',
-    'params' => array( // query params key/values must match what Instagram Graph API is expecting for the endpoint
+    'params' => array( // query params key/values must match what IG API is expecting for the endpoint
         '<KEY>' => '<VALUE>',
         '<KEY>' => '<VALUE>',
         // ...
