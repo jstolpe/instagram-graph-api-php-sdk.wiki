@@ -9,6 +9,9 @@ $config = array( // instantiation config params
     'access_token' => '<ACCESS_TOKEN>',
 );
 
-// instantiate hashtag for use and get info on the hashtag
-$hashtag = ( new Hashtag( $config ) )->getSelf();
+// instantiate hashtag for use
+$hashtag = new Hashtag( $config );
+
+// get info on the hashtag
+$hashtagInfo = $hashtag->getSelf();
 ```
