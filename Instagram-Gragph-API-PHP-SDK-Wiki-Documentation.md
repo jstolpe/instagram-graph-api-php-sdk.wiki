@@ -1,4 +1,3 @@
-# Instagram Gragph API PHP SDK Wiki Documentation
 This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
 
 ## Endpoints
