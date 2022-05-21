@@ -1,0 +1,14 @@
+Represents as Instagram business or creator account.
+
+### Code
+```php
+use Instagram\User\User;
+
+$config = array( // instantiation config params
+    'user_id' => '<USER_ID>',
+    'access_token' => '<ACCESS_TOKEN>',
+);
+
+// instantiate and get the users info
+$user = ( new User( $config ) )->getSelf();
+```
