@@ -1,6 +1,4 @@
 Data on a comment the user was mentioned in.
-
-### Code
 ```php
 use Instagram\User\MentionedComment;
 
