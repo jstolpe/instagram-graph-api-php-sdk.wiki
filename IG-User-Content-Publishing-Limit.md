@@ -9,6 +9,9 @@ $config = array( // instantiation config params
     'access_token' => '<ACCESS_TOKEN>',
 );
 
-// instantiate and get the users content publishing limit
-$contentPublishingLimit = ( new ContentPublishingLimit( $config ) )->getSelf();
+// instantiate content publishing limit
+$contentPublishingLimit = new ContentPublishingLimit( $config );
+
+// get info
+$contentPublishingLimitInfo = $contentPublishingLimit->getSelf();
 ```
