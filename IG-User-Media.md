@@ -82,3 +82,57 @@ $videoContainer = $media->create( $videoContainerParams );
 // get id of the video container
 $videoContainerId = $videoContainer['id'];
 ```
+
+## Creating a Carousel IG Container
+Create an carousel IG Container for use in the post publishing process.
+### Code
+```php
+use Instagram\User\Media;
+
+$config = array( // instantiation config params
+    'user_id' => '<USER_ID>',
+    'access_token' => '<ACCESS_TOKEN>',
+);
+
+// instantiate user media
+$media = new Media( $config );
+
+$carouselContainerParams = array( // container parameters for the carousel post
+    'caption' => '<CAPTION>', // caption for the post
+    'children' => array( // array of container ids for the carousel up to 10 max
+        '<CONATAINER_ID'>,
+        '<CONATAINER_ID'>
+    ),
+    'location_id' => '<LOCATION_ID>', // can be left blank otherwise the id of the facebook page associated with the location you want tagged
+    'user_tags' => array( // array of users to tag in the image
+        array( // key values for the tagged user
+             'username' => '<USERNAME>', // user being tagged
+             'x' => '<COORD_X>', // range 0.0 - 1.0 of where in the image the user gets tagged
+             'y' => '<COORD_Y>' // range 0.0 - 1.0 of where in the image the user gets tagged
+        )
+    )
+);
+
+// create carousel container
+$carouselContainer = $media->create( $carouselContainerParams );
+
+// get id of the image container
+$carouselContainerId = $carouselContainer['id'];
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
