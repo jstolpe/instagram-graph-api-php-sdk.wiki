@@ -1,4 +1,4 @@
-Full URL calls are when you have a fully generated URL complete with endpoint, params, and access token. In this case all you need to do is pass the URL to the sendCustomRequest function
+URL calls are when you have a fully generated URL complete with endpoint, params, and access token. In this case all you need to do is pass the URL to the sendCustomRequest function
 
 ### Example Business Discovery
 ```php
