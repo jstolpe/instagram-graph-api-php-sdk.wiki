@@ -1,6 +1,4 @@
 Represents as Instagram business or creator account.
-
-### Code
 ```php
 use Instagram\User\User;
 
