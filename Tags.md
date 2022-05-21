@@ -15,12 +15,4 @@ $tags = new Tags( $config );
 
 // get posts user is tagged in
 $userTags = $tags->getSelf();
-
-if ( $tags->pagingNextLink ) { // get next page
-    $nextPage = $tags->getPage( Params::NEXT );
-}
-
-if ( $tags->pagingPreviousLink ) { // get prev page
-    $prevPage = $tags->getPage( Params::PREV );
-}
 ```
