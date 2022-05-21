@@ -1,7 +1,6 @@
 Get comments for a media post.
 ## Getting Comments
 Get comments for a specified media post.
-### Code
 ```php
 use Instagram\Media\Comments;
 
@@ -17,10 +16,8 @@ $comments = new Comments( $config );
 // get comments on the media
 $mediaComments = $comments->getSelf();
 ```
-
 ## Creating Comments
 Post a comment on a users media post.
-### Code
 ```php
 use Instagram\Media\Comments;
 
