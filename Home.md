@@ -8,7 +8,7 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
   * [Recent Media](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Hashtag-Recent-Media)
   * [Top Media](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Hashtag-Top-Media)
 * [IG Media](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Media)
-  * Comments
+  * [Comments](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Comments)
   * Children
   * Insights
 * [IG User](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User)
