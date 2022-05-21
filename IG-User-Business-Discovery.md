@@ -1,6 +1,4 @@
 Get info on other Instagram business and creator accounts.
-
-### Code
 ```php
 use Instagram\User\BusinessDiscovery;
 
