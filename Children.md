@@ -1,5 +1,4 @@
 Get children for a media post.
-## Code
 ```php
 use Instagram\Media\Children;
 
