@@ -3,7 +3,6 @@ Live media for an Instagram user.
 ### Code
 ```php
 use Instagram\User\LiveMedia;
-use Instagram\Request\Params;
 
 $config = array( // instantiation config params
     'user_id' => '<IG_USER_ID>',
