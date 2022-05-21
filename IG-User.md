@@ -9,6 +9,9 @@ $config = array( // instantiation config params
     'access_token' => '<ACCESS_TOKEN>',
 );
 
-// instantiate and get the users info
-$user = ( new User( $config ) )->getSelf();
+// instantiate user for use
+$user = new User( $config );
+
+// get user info
+$userInfo = $user->getSelf();
 ```
