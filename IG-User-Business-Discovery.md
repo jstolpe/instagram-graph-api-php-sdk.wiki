@@ -3,7 +3,6 @@ Get info on other Instagram business and creator accounts.
 ### Code
 ```php
 use Instagram\User\BusinessDiscovery;
-use Instagram\Request\Params;
 
 $config = array( // instantiation config params
     'user_id' => '<IG_USER_ID>',
