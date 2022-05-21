@@ -1,6 +1,7 @@
 Allows you to comment on posts and comments the user is tagged in.
 
 ## Replying to a Post
+Reply to a post the user was mentioned in.
 ### Code
 ```php
 use Instagram\User\Mentions;
@@ -23,6 +24,7 @@ $mentions->replyToMedia( $mentionsParams );
 ```
 
 ## Replying to a Comment
+Reply to a comment the user was mentioned in.
 ### Code
 ```php
 use Instagram\User\Mentions;
