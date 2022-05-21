@@ -14,6 +14,7 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
   * [Insights](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Insights)
   * [Live Media](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Live-Media)
   * [Media](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Media)
+  * [Media Publish](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Media-Publish)
   * [Mentions](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Mentions)
   * [Mentioned Comment](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Mentioned-Comment)
   * [Mentioned Media](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Mentioned-Media)
