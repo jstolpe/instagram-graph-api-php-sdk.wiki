@@ -18,9 +18,9 @@ $media = new Media( $config );
 $userMedia = $media->getSelf();
 ```
 
-## Creating a Container
-Create an image, video, or carousel IG Container for use in the post publishing process.
-### Code - Image container
+## Creating an Image Container
+Create an image IG Container for use in the post publishing process.
+### Code
 ```php
 use Instagram\User\Media;
 
@@ -51,4 +51,34 @@ $imageContainer = $media->create( $imageContainerParams );
 
 // get id of the image container
 $imageContainerId = $imageContainer['id'];
+```
+
+## Creating a Video Container
+Create an video IG Container for use in the post publishing process.
+### Code
+```php
+use Instagram\User\Media;
+
+$config = array( // instantiation config params
+    'user_id' => '<USER_ID>',
+    'access_token' => '<ACCESS_TOKEN>',
+);
+
+// instantiate user media
+$media = new Media( $config );
+
+$videoContainerParams = array( // container parameters for the video post
+    'caption' => '<CAPTION>', // caption for the post
+    'video_url' => '<VIDEO_URL>', // url to the video must be on a public server
+    'media_type' => '<MEDIA_TYPE>', // specifying this should be set to VIDEO
+    'is_carousel_item' => <BOOLEAN>, // is this in a carousel
+    'location_id' => '<LOCATION_ID>', // can be left blank otherwise the id of the facebook page associated with the location you want tagged
+    'thumb_offset' => <THUMB_OFFSET> // number of milliseconds in the video to grab the thumbnail
+);
+
+// create video container
+$videoContainer = $media->create( $videoContainerParams );
+
+// get id of the video container
+$videoContainerId = $videoContainer['id'];
 ```
