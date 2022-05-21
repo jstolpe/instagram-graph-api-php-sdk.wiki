@@ -15,10 +15,8 @@ $media = new Media( $config );
 // initial user media response
 $userMedia = $media->getSelf();
 ```
-
 ## Creating an Image IG Container
 Create an image IG Container for use in the post publishing process.
-### Code
 ```php
 use Instagram\User\Media;
 
@@ -50,10 +48,8 @@ $imageContainer = $media->create( $imageContainerParams );
 // get id of the image container
 $imageContainerId = $imageContainer['id'];
 ```
-
 ## Creating a Video IG Container
 Create an video IG Container for use in the post publishing process.
-### Code
 ```php
 use Instagram\User\Media;
 
@@ -80,10 +76,8 @@ $videoContainer = $media->create( $videoContainerParams );
 // get id of the video container
 $videoContainerId = $videoContainer['id'];
 ```
-
 ## Creating a Carousel IG Container
 Create an carousel IG Container for use in the post publishing process.
-### Code
 ```php
 use Instagram\User\Media;
 
