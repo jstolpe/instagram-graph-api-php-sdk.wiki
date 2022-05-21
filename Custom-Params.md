@@ -26,13 +26,13 @@ $userBusinessDiscovery = $businessDiscovery->getSelf();
  */
 
 /**
- * Here is a real example call for business discovery getSelf(). Instead of defaulting to return all the fields,
- * we are only requesting the username and profile picture url. With this custom params array, when the SDK makes
- * the call to the endpoint, it would look like this:
+ * Here is a real example call for business discovery getSelf(). Instead of defaulting to return all 
+ * the fields, we are only requesting the username and profile picture url. With this custom params 
+ * array, when the SDK makes the call to the endpoint, it would look like this:
  *
  * "https://url-to-endpoint/?fields=business_discovery.username(<USERNAME>){username,profile_picture_url}"
  */
-$params = array( // key value pairs must match what the Instagram Graph API expects for the endpoint you are hitting
+$params = array( // key/value pairs must match what the Instagram Graph API expects
     'fields' => 'business_discovery.username(<USERNAME>){username,profile_picture_url}'
 );
 $userBusinessDiscovery = $businessDiscovery->getSelf( $params );
