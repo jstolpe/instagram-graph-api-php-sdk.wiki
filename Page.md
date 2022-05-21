@@ -1,4 +1,3 @@
-# Page
 Get the Instagram user connected to a facebook page.
 
 ### Usage
