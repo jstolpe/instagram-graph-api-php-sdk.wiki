@@ -1,5 +1,4 @@
 Publish an IG container to Instagram.
-### Code
 ```php
 use Instagram\User\MediaPublish;
 
