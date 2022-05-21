@@ -2,7 +2,7 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
 
 ## Endpoints
 * [IG Comment](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Comment)
-  * Replies
+  * [Replies](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Comment-Replies)
 * [IG Container](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Container)
 * [IG Hashtag Search](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Hashtag-Search)
 * [IG Hashtag](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-Hashtag)
