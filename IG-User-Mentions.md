@@ -22,7 +22,7 @@ $mentions->replyToMedia( $mentionsParams );
 ```
 
 
-### Code - Replying to a comment.
+### Code - Replying to a comment
 ```php
 use Instagram\User\Mentions;
 
