@@ -1,7 +1,6 @@
 Get and create replies for a comment.
 ## Getting Replies
 Get replies for a specified comment.
-### Code
 ```php
 use Instagram\Comment\Replies;
 
@@ -19,7 +18,6 @@ $commentReplies = $replies->getSelf();
 ```
 ## Creating Replies
 Create a reply to the specified comment.
-### Code
 ```php
 use Instagram\Comment\Replies;
 
