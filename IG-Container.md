@@ -1,6 +1,4 @@
 Get info on a media container responsible for publishing and Instagram post.
-
-### Code
 ```php
 use Instagram\Container\Container;
 
