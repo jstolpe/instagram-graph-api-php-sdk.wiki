@@ -13,6 +13,7 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
   * [Content Publishing Limit](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Content-Publishing-Limit)
   * [Insights](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Insights)
   * [Live Media](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Live-Media)
+  * [Recently Searched Hashtags](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Recently-Searched-Hashtags)
   * [Stories](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Stories)
   * [Tags](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Tags)
 * [Page](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Page)
