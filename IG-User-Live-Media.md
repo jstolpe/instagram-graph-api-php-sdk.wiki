@@ -15,12 +15,4 @@ $liveMedia = new LiveMedia( $config );
 
 // initial response
 $userLiveMedia = $liveMedia->getSelf();
-
-if ( $liveMedia->pagingNextLink ) { // get next page
-    $nextPage = $liveMedia->getPage( Params::NEXT );
-}
-
-if ( $liveMedia->pagingPreviousLink ) { // get prev page
-    $prevPage = $liveMedia->getPage( Params::PREV );
-}
 ```
