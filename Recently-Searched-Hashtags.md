@@ -1,6 +1,4 @@
 Get hashtags a user has recently searched.
-
-### Code
 ```php
 use Instagram\User\RecentlySearchedHashtags;
 
