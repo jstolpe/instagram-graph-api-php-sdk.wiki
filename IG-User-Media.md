@@ -118,21 +118,4 @@ $carouselContainer = $media->create( $carouselContainerParams );
 
 // get id of the image container
 $carouselContainerId = $carouselContainer['id'];
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ```
