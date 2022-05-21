@@ -10,7 +10,7 @@ $config = array( // instantiation config params
 );
 
 // instantiate hashtag search
-$hashtagSearch = ( new HashtagSearch( $config ) );
+$hashtagSearch = new HashtagSearch( $config );
 
 // get ID for the "developer" hashtag
 $hashtagDeveloper = $hashtagSearch->getSelf( 'developer' ) );
