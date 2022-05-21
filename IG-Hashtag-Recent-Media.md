@@ -3,6 +3,7 @@ Get the most recent media published for a given hashtag.
 ### Code
 ```php
 use Instagram\Hashtag\RecentMedia;
+use Instagram\Request\Params;
 
 $config = array( // instantiation config params
     'user_id' => '<USER_ID>',
