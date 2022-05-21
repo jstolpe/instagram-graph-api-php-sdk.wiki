@@ -8,5 +8,5 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
 * IG Hashtag
 * IG Media
 * IG User
-* Page
+* [Page](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Page)
 
