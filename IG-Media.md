@@ -1,7 +1,6 @@
 Represents an Instagram media post.
 ## Getting a Media Post
 Get data on a specific users media post.
-### Code
 ```php
 use Instagram\Media\Media;
 
@@ -17,10 +16,8 @@ $media = new Media( $config );
 // get info on media post
 $mediaInfo = $media->getSelf();
 ```
-
 ## Enable/Disable Comments on Media Post
 Enable or disable comments on a users media post.
-### Code
 ```php
 use Instagram\Media\Media;
 
