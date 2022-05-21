@@ -16,12 +16,4 @@ $businessDiscovery = new BusinessDiscovery( $config );
 
 // initial business discovery
 $userBusinessDiscovery = $businessDiscovery->getSelf();
-
-if ( $businessDiscovery->pagingNextLink ) { // get next page
-    $nextPage = $businessDiscovery->getPage( Params::NEXT );
-}
-
-if ( $businessDiscovery->pagingPreviousLink ) { // get prev page
-    $prevPage = $businessDiscovery->getPage( Params::PREV );
-}
 ```
