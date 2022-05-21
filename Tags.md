@@ -1,6 +1,4 @@
 Get posts a user has been tagged in.
-
-### Code
 ```php
 use Instagram\User\Tags;
 
