@@ -1,6 +1,4 @@
 Get the most popular posts for a hashtag.
-
-### Code
 ```php
 use Instagram\Hashtag\TopMedia;
 
