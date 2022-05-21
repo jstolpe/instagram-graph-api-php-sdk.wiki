@@ -6,7 +6,7 @@ use Instagram\User\Tags;
 use Instagram\Request\Params;
 
 $config = array( // instantiation config params
-    'user_id' => '<USER_ID>',
+    'user_id' => '<IG_USER_ID>',
     'access_token' => '<ACCESS_TOKEN>',
 );
 
