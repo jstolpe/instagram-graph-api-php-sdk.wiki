@@ -11,4 +11,5 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
 * [IG User](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User)
   * [Business Discovery](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Business-Discovery)
   * [Content Publishing Limit](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Content-Publishing-Limit)
+  * [Insights](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/IG-User-Insights)
 * [Page](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Page)
