@@ -29,3 +29,4 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
 ## Advanced Functionality
 * [Custom Params](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Custom-Params)
 * [Custom API Calls](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Custom-API-Calls)
+* [URL API Calls](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/URL-API-Calls)
