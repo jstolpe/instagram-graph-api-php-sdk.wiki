@@ -9,6 +9,9 @@ $config = array( // instantiation config params
     'access_token' => '<ACCESS_TOKEN>',
 );
 
-// instantiate the container for use and get info
-$container = ( new Container( $config ) )->getSelf();
+// instantiate the container for use
+$container = new Container( $config );
+
+// get info on the container
+$containerInfo = $container->getSelf();
 ```
