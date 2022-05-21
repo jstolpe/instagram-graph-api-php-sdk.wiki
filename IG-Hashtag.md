@@ -1,6 +1,4 @@
 Instagram hashtag.
-
-### Code
 ```php
 use Instagram\Hashtag\Hashtag;
 
