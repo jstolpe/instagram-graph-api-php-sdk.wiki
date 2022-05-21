@@ -1,5 +1,4 @@
 Get insights on a media post.
-## Code
 ```php
 use Instagram\Media\Insights;
 
