@@ -27,5 +27,5 @@ This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
   * [Tags](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Tags)
 * [Page](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Page)
 ## Advanced Functionality
-* [Customizing Params](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Custom-Params)
+* [Custom Params](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Custom-Params)
 * [Custom API Calls](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Custom-API-Calls)
