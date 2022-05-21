@@ -3,7 +3,6 @@ Get the most recent media published for a given hashtag.
 ### Code
 ```php
 use Instagram\Hashtag\RecentMedia;
-use Instagram\Request\Params;
 
 $config = array( // instantiation config params
     'user_id' => '<USER_ID>',
@@ -16,12 +15,4 @@ $recentMedia = new RecentMedia( $config );
 
 // recent media for a hashtag
 $recentMediaForHashtag = $recentMedia->getSelf();
-
-if ( $recentMedia->pagingNextLink ) { // get next page
-    $nextPage = $recentMedia->getPage( Params::NEXT );
-}
-
-if ( $recentMedia->pagingPreviousLink ) { // get prev page
-    $prevPage = $recentMedia->getPage( Params::PREV );
-}
 ```
