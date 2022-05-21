@@ -3,7 +3,6 @@ Get social metrics for an Instagram user.
 ### Code
 ```php
 use Instagram\User\Insights;
-use Instagram\Request\Params;
 
 $config = array( // instantiation config params
     'user_id' => '<IG_USER_ID>',
