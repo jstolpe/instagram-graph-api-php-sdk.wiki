@@ -92,8 +92,8 @@ $media = new Media( $config );
 $carouselContainerParams = array( // container parameters for the carousel post
     'caption' => '<CAPTION>', // caption for the post
     'children' => array( // array of container ids for the carousel up to 10 max
-        '<CONATAINER_ID'>,
-        '<CONATAINER_ID'>
+        '<CONATAINER_ID>',
+        '<CONATAINER_ID>'
     ),
     'location_id' => '<LOCATION_ID>', // can be left blank otherwise the id of the facebook page associated with the location you want tagged
     'user_tags' => array( // array of users to tag in the image
