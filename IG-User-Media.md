@@ -5,8 +5,8 @@ Get the users media.
 use Instagram\User\Media;
 
 $config = array( // instantiation config params
-    'user_id' => $userId,
-    'access_token' => $accessToken,
+    'user_id' => '<IG_USER_ID>',
+    'access_token' => '<ACCESS_TOKEN>',
 );
 
 // instantiate user media
