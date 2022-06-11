@@ -1,4 +1,4 @@
-To get an access token, users must first login through the facebook login dialog. Facebook will then send the user back to your redirect uri with a code variable in the url which you then exchange for an access token.
+To get an access token, users must first login through the facebook login dialog. Facebook will then send the user back to your redirect uri with a code variable in the url which you then exchange for an access token. We can also debug an access token, check what permissions it has, and revoke permissions on it as well.
 
 ## Facebook Login Dialog
 Display a link for the user to click on and login with Facebook. Once the user logs in with Facebook, Facebook will send them to the redirect uri. The redirect uri in your code must also be entered in the Facebook Login settings of you app under "Valid OAuth Redirect URIs".
@@ -59,4 +59,34 @@ if ( !$accessToken->isLongLived() ) { // check if our access token is short live
     $userAccessToken = $longLived['access_token'];
 }
 ```
+## Debugging Access Tokens
+Debugging an access token can get you info on the token like when it expires, if it valid, the permissions, the user id, and more! All you need to provide is the token you want debugged along with a developer or admin user access token for your app.
+```php
+use Instagram\AccessToken\AccessToken;
 
+$config = array( // instantiation config params
+    'value' => '<ACCESS_TOKEN>', // access token to debug
+    'access_token' => '<ACCESS_TOKEN>' // an admin or developer access token for the app
+);
+
+// instantiate our access token class
+$accessToken = new AccessToken( $config );
+
+// debug the token
+$debug = $accessToken->debug();
+```
+## Get Access Token Permissions
+```php
+use Instagram\AccessToken\AccessToken;
+
+$config = array(
+    'user_id' => '<USER_ID>',
+    'access_token' => '<ACCESS_TOKEN>'
+);
+
+// instantiate our access token class
+$accessToken = new AccessToken( $config );
+
+// get permissions and the status of those permissions on the access token
+$permissions = $accessToken->getPermissions();
+```
