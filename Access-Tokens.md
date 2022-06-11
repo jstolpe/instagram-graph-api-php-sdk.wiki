@@ -1,4 +1,3 @@
-## Access Tokens
 To get an access token, users must first login through the facebook login dialog. Facebook will then send the user back to your redirect uri with a code variable in the url which you then exchange for an access token.
 
 ## Facebook Login Dialog
