@@ -76,6 +76,7 @@ $accessToken = new AccessToken( $config );
 $debug = $accessToken->debug();
 ```
 ## Get Access Token Permissions
+With the user id and access token you can get a list of the permissions along with their status on the access token
 ```php
 use Instagram\AccessToken\AccessToken;
 
@@ -87,6 +88,25 @@ $config = array(
 // instantiate our access token class
 $accessToken = new AccessToken( $config );
 
-// get permissions and the status of those permissions on the access token
+// get permissions
 $permissions = $accessToken->getPermissions();
+```
+## Revoking Access Token Permissions
+We can revoke any permissions on an access token. We can revoke individual permissions or we can revoke them all at the same time.
+```php
+use Instagram\AccessToken\AccessToken;
+
+$config = array(
+    'user_id' => '<USER_ID>',
+    'access_token' => '<ACCESS_TOKEN>'
+);
+
+// instantiate our access token class
+$accessToken = new AccessToken( $config );
+
+// permissions to revoke (leave blank to revoke all permissions)
+$revokePermissionName = '<PERMISSION>';
+
+// revoke the specified permission (if no name is passed in all permissions will be revoked)
+$revoke = $accessToken->revokePermissions( $revokePermissionName );
 ```
