@@ -53,10 +53,7 @@ $newToken = $accessToken->getAccessTokenFromCode( $_GET['code'], $redirectUri );
         
 if ( !$accessToken->isLongLived() ) { // check if our access token is short lived (expires in hours)
     // exchange the short lived token for a long lived token which last about 60 days
-    $longLived = $accessToken->getLongLivedAccessToken( $newToken['access_token'] );
-    
-    // we have a long lived user access token!
-    $userAccessToken = $longLived['access_token'];
+    $newToken = $accessToken->getLongLivedAccessToken( $newToken['access_token'] );
 }
 ```
 ## Debugging Access Tokens
