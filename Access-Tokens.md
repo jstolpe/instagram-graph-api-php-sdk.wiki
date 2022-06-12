@@ -28,7 +28,7 @@ $permissions = array( // permissions to request from the user
 $facebookLogin = new FacebookLogin( $config );
 
 // display login dialog link
-echo '<pre><a href="' . $facebookLogin->getLoginDialogUrl( $redirectUri, $permissions ) . '">' .
+echo '<a href="' . $facebookLogin->getLoginDialogUrl( $redirectUri, $permissions ) . '">' .
     'Log in with Facebook' .
 '</a>';
 ```
