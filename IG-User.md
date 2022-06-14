@@ -1,4 +1,6 @@
-Represents as Instagram business or creator account.
+Get info and pages for a user.
+## Get User Info
+Get the users profile info.
 ```php
 use Instagram\User\User;
 
@@ -12,4 +14,19 @@ $user = new User( $config );
 
 // get user info
 $userInfo = $user->getSelf();
+```
+## Get Users Facebook Pages
+Get the facebook pages connected to the user.
+```php
+use Instagram\User\User;
+
+$config = array( // instantiation config params
+    'access_token' => '<ACCESS_TOKEN>',
+);
+
+// instantiate and get the users info
+$user = new User( $config );
+
+// get the users pages
+$pages = $user->getUserPages();
 ```
