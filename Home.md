@@ -1,6 +1,6 @@
 This wiki contains documentation on how to use the Instagram Graph API PHP SDK.
 
-[YouTube Tutorial](https://www.youtube.com/watch?v=qk8RAawrkhY)
+[YouTube Tutorial](https://www.youtube.com/watch?v=qk8RAawrkhY&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t)
 
 ## Endpoints
 * [Access Tokens](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/Access-Tokens)
