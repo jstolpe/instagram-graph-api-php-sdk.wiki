@@ -17,6 +17,8 @@ $userInfo = $user->getSelf();
 ```
 ## Get Users Facebook Pages
 Get the facebook pages connected to the user.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=n43JIBAVu44)
 ```php
 use Instagram\User\User;
 
