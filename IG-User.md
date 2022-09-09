@@ -1,6 +1,8 @@
 Get info and pages for a user.
 ## Get User Info
 Get the users profile info.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=BlispxUAyuo)
 ```php
 use Instagram\User\User;
 
