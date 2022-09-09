@@ -1,4 +1,6 @@
 Get the Instagram user connected to a facebook page.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=Ry9UG_SfUS0)
 ```php
 use Instagram\Page\Page;
 
