@@ -34,7 +34,8 @@ $config = array( // instantiation config params
 $businessDiscovery = new BusinessDiscovery( $config );
 
 $params = array( // custom params for the endpoint
-    'fields' => 'business_discovery.username(' . $config['username'] . '){username,media_count,media{id,caption,children{id,media}}}'
+    // example fields string "business_discovery.username(' . $config['username'] . '){username,media_count,media{id,caption,children{id,media}}}"
+    'fields' => '<FIELDS_STRING>'
 );
 
 // initial business discovery
