@@ -17,6 +17,34 @@ $media = new Media( $config );
 // initial user media response
 $userMedia = $media->getSelf();
 ```
+## Pagination
+The Instagram Graph API does not return all posts in one response but it will let us know if there are previous and next pages. The SDK takes care of building the links behind the scenes so all you need to do to get previous and next pages is make sure they exist and then call the getMediaPage() function.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=x84Vm5wyBBI&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t&index=10&t=138s)
+```php
+use Instagram\User\Media;
+use Instagram\Request\Params;
+
+$config = array( // instantiation config params
+    'user_id' => '<IG_USER_ID>',
+    'access_token' => '<ACCESS_TOKEN>',
+);
+
+// instantiate user media
+$media = new Media( $config );
+
+// initial user media response
+$userMedia = $media->getSelf();
+
+
+if ( $media->pagingNextLink ) { // get next page
+    $nextPage = $media->getPage( Params::NEXT );
+}
+
+if ( $media->pagingPreviousLink ) { // get prev page
+    $prevPage = $media->getPage( Params::PREV );
+}
+```
 ## Creating an Image IG Container
 Create an image IG Container for use in the post publishing process.
 ```php
