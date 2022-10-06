@@ -1,6 +1,8 @@
 Get and create media posts for a user.
 ## Getting a Users Media
 Get the users media.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=x84Vm5wyBBI&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t&index=7)
 ```php
 use Instagram\User\Media;
 
