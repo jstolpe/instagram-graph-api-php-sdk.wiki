@@ -36,7 +36,6 @@ $media = new Media( $config );
 // initial user media response
 $userMedia = $media->getSelf();
 
-
 if ( $media->pagingNextLink ) { // get next page
     $nextPage = $media->getPage( Params::NEXT );
 }
