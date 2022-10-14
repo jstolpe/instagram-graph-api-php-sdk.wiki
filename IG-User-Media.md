@@ -19,6 +19,8 @@ $userMedia = $media->getSelf();
 ```
 ## Creating an Image IG Container
 Create an image IG Container for use in the post publishing process.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=3uXuKgOXhUA&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t&index=8)
 ```php
 use Instagram\User\Media;
 
