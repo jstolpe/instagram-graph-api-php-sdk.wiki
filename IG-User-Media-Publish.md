@@ -1,4 +1,6 @@
 Publish an IG container to Instagram.
+
+[YouTube Tutorial - Publish Image](https://www.youtube.com/watch?v=3uXuKgOXhUA&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t&index=8)
 ```php
 use Instagram\User\MediaPublish;
 
