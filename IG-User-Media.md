@@ -54,6 +54,8 @@ $imageContainerId = $imageContainer['id'];
 ```
 ## Creating a Video IG Container
 Create an video IG Container for use in the post publishing process.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=gyKhpNnt61E&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t&index=9)
 ```php
 use Instagram\User\Media;
 
