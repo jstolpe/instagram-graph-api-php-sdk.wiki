@@ -2,6 +2,8 @@ To get an access token, users must first login through the facebook login dialog
 
 [YouTube Tutorial](https://www.youtube.com/watch?v=_teASazXZ3s&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t&index=2)
 
+[Blog Post](https://justinstolpe.com/blog/2022/06/17/access-tokens-with-the-instagram-graph-api-php-sdk/)
+
 ## Facebook Login Dialog
 Display a link for the user to click on and login with Facebook. Once the user logs in with Facebook, Facebook will send them to the redirect uri. The redirect uri in your code must also be entered in the Facebook Login settings of you app under "Valid OAuth Redirect URIs".
 ```php
