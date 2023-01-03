@@ -84,6 +84,8 @@ $videoContainerId = $videoContainer['id'];
 ```
 ## Creating a Carousel IG Container
 Create an carousel IG Container for use in the post publishing process.
+
+[YouTube Tutorial](https://www.youtube.com/watch?v=GP5qZKo6hi4&list=PL0glhsZ01I-D_KdzCFklZLYQxwZ9Pug-t&index=11)
 ```php
 use Instagram\User\Media;
 
